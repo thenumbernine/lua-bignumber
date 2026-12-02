@@ -1,13 +1,13 @@
-### BigNumber in Lua
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
+### BigNumber in Lua
 
 This is a big number class that I made for assistance with some Project Euler problems.
 
 It supports infinite-precision for rational numbers, as well as finite-precision.
 The finite-precision support is not fully developed.
 
-It supports 
+It supports
 - construction from strings:
 
 	`a = big'123'`
